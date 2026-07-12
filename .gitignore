@@ -1,0 +1,46 @@
+# ========================
+# Node & Dependencies
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.*
+!.env.example # (Optional: Keep an example file for other devs)
+
+# ========================
+# Build & Output (Frontend/Backend)
+# ========================
+dist/
+build/
+out/
+coverage/
+.next/
+.nuxt/
+
+# ========================
+# Python / AI Services
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# ========================
+# OS & Editor Files
+# ========================
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Credentials
+serviceAccount.json
